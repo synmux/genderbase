@@ -5,7 +5,7 @@
     "url": "https://github.com/synmux"
   },
   "dependencies": {
-    "@biomejs/biome": "^2.6.7",
+    "@biomejs/biome": "^2.6.8",
     "@fontsource-variable/fraunces": "^5.3.0",
     "@fontsource-variable/sora": "^5.3.0",
     "@hotwired/stimulus": "^3.2.2",
@@ -13,18 +13,18 @@
     "@tailwindcss/forms": "^0.5.11",
     "@tailwindcss/postcss": "^4.3.5",
     "@tailwindcss/typography": "^0.5.20",
-    "autoprefixer": "^10.6.2",
-    "daisyui": "^5.8.0",
-    "postcss": "^8.5.32",
+    "autoprefixer": "^10.7.0",
+    "daisyui": "^5.8.2",
+    "postcss": "^8.5.33",
     "postcss-cli": "^12.0.0",
     "postcss-flexbugs-fixes": "^5.0.2",
     "postcss-import": "^17.0.1",
     "postcss-nesting": "^14.0.3",
     "postcss-url": "^10.1.4",
-    "stylelint": "^18.0.0",
+    "stylelint": "^18.1.0",
     "stylelint-config-prettier": "^9.0.5",
-    "stylelint-config-recommended": "^19.0.0",
-    "stylelint-config-standard": "^41.0.0",
+    "stylelint-config-recommended": "^19.1.0",
+    "stylelint-config-standard": "^41.1.0",
     "stylelint-config-tailwindcss": "^1.0.1",
     "tailwindcss": "^4.3.5"
   },
@@ -32,12 +32,12 @@
     "@eslint/css": "^2.0.1",
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.1.1",
-    "@eslint/markdown": "^8.0.3",
+    "@eslint/markdown": "^9.0.0",
     "@trunkio/launcher": "^1.3.4",
     "esbuild": "^0.28.2",
-    "eslint": "^10.14.0",
+    "eslint": "^10.15.0",
     "globals": "^17.14.0",
-    "npm-run-all2": "^9.0.4"
+    "npm-run-all2": "^9.1.0"
   },
   "engines": {
     "node": "^24.20.0"
