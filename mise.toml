@@ -5,8 +5,9 @@ GENDERBASE_MISE_ACTIVE = 'true'
 env_file = '.env'
 
 [tools]
-node = "26.12.1"
-ruby = { version = '4.0.7' }
+node = { version = '26.14.0' }
+pnpm = { version = '12.25.1' }
+ruby = { version = '4.0.10' }
 
 [tasks]
 'db:reset' = { run = [

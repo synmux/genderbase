@@ -2,7 +2,7 @@
 
 source "https://rubygems.org" # https://github.com/rubygems/rubygems
 
-ruby "4.0.7"
+ruby "4.0.10"
 
 gem "rails"                  # https://github.com/rails/rails
 gem "fileutils"              # https://github.com/ruby/fileutils
